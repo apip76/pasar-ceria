@@ -1,0 +1,7 @@
+{
+  // Dipakai jika deploy lewat Cloudflare Workers (static assets) atau `npx wrangler deploy`.
+  // Untuk Cloudflare Pages via GitHub, file ini tidak diperlukan (aman dibiarkan).
+  "name": "pasar-ceria",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
