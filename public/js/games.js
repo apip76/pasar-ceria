@@ -65,7 +65,7 @@ Layar.kuis = () => {
   const so = s.soal;
   const opsi = so.tata === 'daftar'
     ? `<div class="daftar">${so.opsi.map((o, i) => `<button class="opsi-teks" data-aksi="opsi" data-arg="${i}">${o.html}</button>`).join('')}</div>`
-    : `<div class="opsi-grid ${so.kolom === 2 ? 'k2' : ''}">${so.opsi.map((o, i) => `<button class="opsi" data-aksi="opsi" data-arg="${i}">${o.html}</button>`).join('')}</div>`;
+    : `<div class="opsi-grid ${so.kolom === 2 ? 'k2' : ''} ${so.auto ? 'auto' : ''}">${so.opsi.map((o, i) => `<button class="opsi" data-aksi="opsi" data-arg="${i}">${o.html}</button>`).join('')}</div>`;
   el.innerHTML = `
     <div class="topbar">
       <button class="btn-ikon" data-aksi="hub">🏠</button>
@@ -134,15 +134,17 @@ function selesaiKuis() {
   const koin = s.benar * 2 + Math.min(s.maxKombo, 8) + (sempurna ? 10 : 0);
   const rasio = s.benar / s.total;
   const bintang = sempurna || rasio >= 0.8 ? 3 : rasio >= 0.5 ? 2 : 1;
-  hadiah({ koin, bintang: sempurna ? 1 : 0 });
+  const bonus = s.id === 'campur' ? s.benar * 2 : 0;
+  hadiah({ koin: koin + bonus, bintang: sempurna ? 1 : 0 });
   const kartu = [];
   if (sempurna) { kartu.push(kartuAcak()); beri('sempurna'); }
+  if ((sempurna || (s.id === 'campur' && rasio >= 0.8)) && LENCANA.some(l => l.k === s.id)) beri(s.id);
   if (s.maxKombo >= 5) beri('kombo5');
   akhir({
     ikon: sempurna ? '🏆' : rasio >= 0.5 ? '🌟' : '💪',
     judul: sempurna ? 'Sempurna!' : rasio >= 0.5 ? 'Hebat!' : 'Terus berlatih!',
     sub: `${s.benar} dari ${s.total} benar di percobaan pertama` + (s.maxKombo >= 3 ? ` • kombo terbaik ${s.maxKombo} 🔥` : ''),
-    bintang, koin, bintangTambah: sempurna ? 1 : 0, kartu, ulang: s.id
+    bintang, koin: koin + bonus, bintangTambah: sempurna ? 1 : 0, kartu, ulang: s.id
   });
 }
 
@@ -254,10 +256,8 @@ function genMat() {
 }
 
 function genKuis(s) {
-  const bank = KUIS[tierAktif()] || KUIS.sd1;
-  let i; do { i = rnd(bank.length); } while (s.pakai.includes(i) && s.pakai.length < bank.length);
-  s.pakai.push(i);
-  const [q, benar, ...salah] = bank[i];
+  const t = tierAktif(), bank = KUIS[t] || KUIS.sd1;
+  const [q, benar, ...salah] = bank[ambilBaru('kuis' + t, bank.length, s)];
   return { area: 'pengetahuan', tanya: q, tata: 'daftar', opsi: opsiTeks(benar, salah) };
 }
 
@@ -556,7 +556,7 @@ function selesaiBalon() {
 function mulaiMemori() {
   catatSesi();
   const t = tierAktif(), n = { b1: 3, b2: 4, sd1: 6, sd2: 8 }[t], kol = { b1: 3, b2: 4, sd1: 4, sd2: 4 }[t];
-  const e = shuffle(EMO_MEM).slice(0, n);
+  const e = shuffle(pilih(TEMA_MEM)).slice(0, n);
   State.memori = { kartu: shuffle([...e, ...e]).map(x => ({ e: x, buka: false, cocok: false })), buka: [], cocok: 0, gerak: 0, n, kol, kunci: false };
   go('memori');
 }

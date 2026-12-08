@@ -259,3 +259,17 @@ button { font-family: inherit; border: none; cursor: pointer; color: inherit; to
 #efek { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 40; }
 #efek span { position: absolute; top: -40px; animation: jatuh linear forwards; }
 @keyframes jatuh { to { transform: translateY(110vh) rotate(360deg); } }
+
+/* ===== v4: menu 2 kolom & game baru ===== */
+.pintu-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+.pintu { flex-direction: column; text-align: center; gap: 4px; padding: 14px 8px; }
+.pintu.lebar { grid-column: 1 / -1; flex-direction: row; text-align: left; gap: 12px; padding: 14px 16px; }
+.pintu-emoji { font-size: 34px; width: auto; line-height: 1.1; }
+.pintu-teks b { font-size: 15px; }
+.pintu-teks small { display: block; font-size: 11px; line-height: 1.25; margin-top: 2px; }
+.arab { font-family: 'Noto Naskh Arabic','Amiri','Scheherazade New','Traditional Arabic','Arial',serif; font-size: clamp(38px, 12vw, 56px); line-height: 1.4; color: #2e7d57; direction: rtl; }
+.arab.besar { font-size: 96px; text-align: center; margin-bottom: 8px; line-height: 1.3; }
+.jam { display: block; width: min(230px, 62vw); margin: 0 auto 14px; }
+.pernyataan { font-size: 19px; font-weight: 800; text-align: center; line-height: 1.4; margin: 6px 4px 16px; color: #8a5cf6; }
+.opsi-grid.k2.auto .opsi { aspect-ratio: auto; min-height: 120px; padding: 8px; }
+.opsi-grid.k2.auto .hitung-baris { font-size: 24px; margin: 0; min-height: 0; gap: 2px; }

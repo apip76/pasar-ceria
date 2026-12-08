@@ -6,17 +6,28 @@ Game belajar untuk anak usia **2–13 tahun**. Tanpa iklan, tanpa game over, dat
 
 | Game | 2–3 th | 4–5 th | 6–9 th | 10–13 th |
 |---|:--:|:--:|:--:|:--:|
+| 🎲 Tantangan Campur (semua jenis soal diacak, bonus koin ×2) | ✅ | ✅ | ✅ | ✅ |
 | 🦌 Ketuk Teman Kiki (warna, bentuk, hitung) | ✅ | ✅ | | |
 | 🐘 Tebak Hewan (nama, suara, makanan) | ✅ | ✅ | ✅ | |
+| 👤 Tebak Bayangan | ✅ | ✅ | | |
+| ⚖️ Mana Lebih Banyak? | ✅ | ✅ | | |
+| 🔍 Mana yang Berbeda? (gambar → kelompok kata → bilangan) | ✅ | ✅ | ✅ | ✅ |
+| 🧩 Lanjutkan Pola | | ✅ | ✅ | |
 | 🔤 Main Kata (huruf awal / lengkapi huruf / susun kata & ejaan baku) | | ✅ | ✅ | ✅ |
-| 🧮 Matematika Kilat (dengan timer & kombo) | | | ✅ | ✅ |
+| 🌙 Dunia Islami (bergambar → rukun, doa, nabi → sirah, haji, Al-Qur'an) | ✅ | ✅ | ✅ | ✅ |
+| ع Huruf Hijaiyah (huruf → semua huruf → huruf berharakat) | | ✅ | ✅ | ✅ |
+| 🧮 Matematika Kilat (timer & kombo) | | | ✅ | ✅ |
+| ✅ Benar atau Salah? (timer) | | | ✅ | ✅ |
+| ⏰ Baca Jam (jam pas/setengah → kelipatan 5 menit) | | | ✅ | ✅ |
 | 🇮🇩 Kuis Nusantara | | | ✅ | ✅ |
-| 🏪 Kasir Pintar (soal acak, uang makin besar) | | | ✅ | ✅ |
-| 🎈 Pecahkan Balon (warna → angka → kelipatan & prima) | ✅ | ✅ | ✅ | ✅ |
-| 🧠 Pasangan Ingatan (3 → 8 pasang) | ✅ | ✅ | ✅ | ✅ |
-| 🎵 Gamelan Goyang (4 nada → 6 nada, makin cepat) | ✅ | ✅ | ✅ | ✅ |
+| 🏪 Kasir Pintar (soal acak) | | | ✅ | ✅ |
+| 🎈 Pecahkan Balon (warna → angka → kelipatan, prima, kuadrat) | ✅ | ✅ | ✅ | ✅ |
+| 🧠 Pasangan Ingatan (3 → 8 pasang, 4 tema acak termasuk tema Islami) | ✅ | ✅ | ✅ | ✅ |
+| 🎵 Gamelan Goyang (4 nada → 6 nada) | ✅ | ✅ | ✅ | ✅ |
 
-Fitur penyemangat: level & gelar, kombo 🔥, bonus harian & rangkaian hari bermain, 32 kartu koleksi Nusantara, 10 lencana, konfeti, dan dasbor orang tua (dikunci soal perkalian) dengan laporan kemampuan serta pengaturan usia anak.
+**Agar anak tidak cepat bosan:** soal tidak diulang dalam satu sesi, dan aplikasi mengingat soal yang baru muncul (per anak) sehingga soal yang sama baru kembali setelah sebagian besar bank soal terpakai. Ada ±150 soal pilihan ganda (umum + Islami), ditambah soal yang dibuat acak (matematika, kasir, jam, pola, hijaiyah, dll).
+
+Fitur penyemangat: level & gelar, kombo 🔥, bonus harian & rangkaian hari bermain, 42 kartu koleksi (termasuk kartu Islami), 14 lencana, konfeti, dan dasbor orang tua (dikunci soal perkalian) dengan laporan kemampuan serta pengaturan usia anak.
 
 ## Struktur proyek
 
@@ -27,7 +38,8 @@ pasar-ceria/
 │   ├── css/style.css
 │   ├── js/data.js           ← bank soal & konten (mudah ditambah)
 │   ├── js/core.js           ← penyimpanan, suara, progres, router
-│   ├── js/games.js          ← semua minigame
+│   ├── js/games.js          ← mesin kuis, gamelan, kasir, balon, memori
+│   ├── js/games2.js         ← game variasi (Islami, hijaiyah, jam, pola, dll)
 │   ├── js/app.js            ← layar profil, menu, dasbor
 │   ├── sw.js                ← service worker (bisa dimainkan offline)
 │   ├── manifest.webmanifest ← bisa di-"Install" ke layar utama HP
@@ -92,9 +104,9 @@ python3 -m http.server 8080     # lalu buka http://localhost:8080
 
 ## Menambah soal
 
-- **Kuis pengetahuan:** tambahkan baris di `KUIS.sd1` atau `KUIS.sd2` pada `public/js/data.js`: `['Pertanyaan?', 'Jawaban benar', 'Salah 1', 'Salah 2']`.
+- **Kuis pengetahuan:** tambahkan baris di `KUIS.sd1` / `KUIS.sd2`, dan **soal Islami** di `ISLAM.sd1` / `ISLAM.sd2` pada `public/js/data.js`: `['Pertanyaan…', 'Jawaban benar', 'Salah 1', 'Salah 2']`. Soal yang berakhiran `…` otomatis juga dipakai di game *Benar atau Salah?*.
 - **Hewan, kata, ejaan baku, kartu koleksi, lencana:** semuanya array di `data.js`.
-- Setelah mengubah file, naikkan angka `V` di `public/sw.js` (mis. `pasarceria-v4`) agar cache perangkat lama diperbarui.
+- Setelah mengubah file, naikkan angka `V` di `public/sw.js` (mis. `pasarceria-v5`) agar cache perangkat lama diperbarui.
 
 ## Catatan
 

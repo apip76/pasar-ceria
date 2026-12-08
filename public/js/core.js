@@ -33,7 +33,7 @@ const tierAktif = () => { const p = profilAktif(); return p ? p.tier : 'b2'; };
 function dataProfil(id) {
   if (!DB.data[id]) DB.data[id] = {};
   const d = DB.data[id];
-  d.area = d.area || {}; d.kartu = d.kartu || []; d.harian = d.harian || {}; d.flag = d.flag || {};
+  d.riwayat = d.riwayat || {}; d.area = d.area || {}; d.kartu = d.kartu || []; d.harian = d.harian || {}; d.flag = d.flag || {};
   d.koin = d.koin || 0; d.bintang = d.bintang || 0;
   if (d.xp == null) d.xp = d.koin + d.bintang * 5;
   return d;

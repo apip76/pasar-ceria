@@ -73,10 +73,9 @@ Layar.hub = () => {
     </div>
     <div class="pintu-grid">
       ${daftar.map((g, i) => `
-        <button class="pintu c${i % 4}" data-aksi="main" data-arg="${g.id}">
+        <button class="pintu c${i % 4}${g.id === 'campur' ? ' lebar' : ''}" data-aksi="main" data-arg="${g.id}">
           <span class="pintu-emoji">${g.ico}</span>
           <span class="pintu-teks"><b>${g.nama}</b><small>${g.sub(p.tier)}</small></span>
-          <span style="opacity:.4">▶</span>
         </button>`).join('')}
     </div>
     <button class="btn-kedua" style="margin-top:16px" data-aksi="koleksi">🎴 Koleksi & Lencana (${d.kartu.length}/${KARTU.length})</button>

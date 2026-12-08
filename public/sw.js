@@ -1,6 +1,6 @@
 /* Service worker: network-first supaya update selalu terbaru, cache sebagai cadangan offline */
-const V = 'pasarceria-v3';
-const ASET = ['./', 'index.html', 'css/style.css', 'js/data.js', 'js/core.js', 'js/games.js', 'js/app.js',
+const V = 'pasarceria-v4';
+const ASET = ['./', 'index.html', 'css/style.css', 'js/data.js', 'js/core.js', 'js/games.js', 'js/games2.js', 'js/app.js',
   'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {

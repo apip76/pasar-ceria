@@ -107,7 +107,7 @@ const KUIS = {
     ['Jumlah sila dalam Pancasila ada…', '5', '3', '7'],
     ['Berapa bulan dalam satu tahun?', '12', '10', '11'],
     ['Bagian tumbuhan yang menyerap air dari tanah adalah…', 'Akar', 'Daun', 'Bunga'],
-    ['Hewan yang bisa terbang adalah…', 'Burung', 'Kucing', 'Ikan']
+    ['Hewan yang bisa terbang adalah…', 'Burung', 'Kucing', 'Sapi']
   ],
   sd2: [
     ['Sumpah Pemuda diikrarkan pada tahun…', '1928', '1945', '1908'],
@@ -194,3 +194,216 @@ const LABEL_AREA = {
   matematika: 'Matematika', pengetahuan: 'Pengetahuan umum', irama: 'Mengingat irama',
   kembalian: 'Hitung kembalian', balon: 'Fokus & kecepatan', memori: 'Daya ingat'
 };
+
+/* =========================================================
+   TAMBAHAN v4 — lebih banyak soal & materi Islami
+   ========================================================= */
+KUIS.sd1.push(
+  ['Hewan berkantung yang bergerak dengan melompat adalah…', 'Kanguru', 'Kelinci', 'Kuda'],
+  ['Alat untuk menulis di papan tulis hitam adalah…', 'Kapur', 'Gunting', 'Sendok'],
+  ['Campuran warna merah dan kuning menjadi warna…', 'Oranye', 'Hijau', 'Ungu'],
+  ['Campuran warna biru dan kuning menjadi warna…', 'Hijau', 'Oranye', 'Merah'],
+  ['Bunga yang menjadi puspa bangsa Indonesia adalah…', 'Melati', 'Mawar', 'Tulip'],
+  ['Rasa gula adalah…', 'Manis', 'Asam', 'Pahit'],
+  ['Anggota tubuh untuk mencium bau adalah…', 'Hidung', 'Mata', 'Telinga'],
+  ['Jumlah jari pada kedua tangan ada…', '10', '8', '12'],
+  ['Dua musim di Indonesia adalah…', 'Hujan dan Kemarau', 'Semi dan Gugur', 'Salju dan Panas'],
+  ['Benda langit yang bersinar di malam hari adalah…', 'Bulan', 'Matahari', 'Awan'],
+  ['Kendaraan yang berjalan di atas rel adalah…', 'Kereta api', 'Kapal', 'Pesawat'],
+  ['Segitiga memiliki sisi sebanyak…', '3', '4', '5'],
+  ['Persegi memiliki sisi sebanyak…', '4', '3', '6'],
+  ['Hewan laut besar yang menyemburkan air dari kepalanya adalah…', 'Paus', 'Hiu', 'Penyu'],
+  ['Makanan pokok sebagian besar masyarakat Indonesia adalah…', 'Nasi', 'Roti', 'Keju'],
+  ['Ulat berubah menjadi…', 'Kupu-kupu', 'Lebah', 'Belalang'],
+  ['Presiden pertama Republik Indonesia adalah…', 'Soekarno', 'Soeharto', 'Habibie'],
+  ['Pelangi memiliki warna sebanyak…', '7', '5', '10'],
+  ['Candi Borobudur terletak di Pulau…', 'Jawa', 'Bali', 'Sumatra'],
+  ['Pulau yang dijuluki Pulau Dewata adalah…', 'Bali', 'Jawa', 'Sulawesi'],
+  ['Hewan yang suka makan pisang adalah…', 'Monyet', 'Singa', 'Ikan'],
+  ['Tempat kita belajar bersama guru adalah…', 'Sekolah', 'Pasar', 'Stasiun'],
+  ['Alat untuk memotong kertas adalah…', 'Gunting', 'Sapu', 'Payung'],
+  ['Hewan yang mengeluarkan suara "kukuruyuk" di pagi hari adalah…', 'Ayam jantan', 'Bebek', 'Kucing']
+);
+KUIS.sd2.push(
+  ['Ibu kota Provinsi Jawa Barat adalah…', 'Bandung', 'Bogor', 'Cirebon'],
+  ['Ibu kota Provinsi Jawa Timur adalah…', 'Surabaya', 'Malang', 'Semarang'],
+  ['Gunung tertinggi di Pulau Jawa adalah…', 'Semeru', 'Merapi', 'Bromo'],
+  ['Danau terbesar di Indonesia adalah…', 'Danau Toba', 'Danau Singkarak', 'Danau Maninjau'],
+  ['Selat yang memisahkan Pulau Jawa dan Sumatra adalah…', 'Selat Sunda', 'Selat Malaka', 'Selat Bali'],
+  ['Organ tubuh yang memompa darah adalah…', 'Jantung', 'Paru-paru', 'Ginjal'],
+  ['Zat hijau daun disebut…', 'Klorofil', 'Stomata', 'Xilem'],
+  ['Bilangan prima terkecil adalah…', '2', '1', '3'],
+  ['Hasil dari 12 × 12 adalah…', '144', '124', '154'],
+  ['Keliling persegi dengan panjang sisi 5 cm adalah…', '20 cm', '25 cm', '10 cm'],
+  ['Besar sudut siku-siku adalah…', '90°', '45°', '180°'],
+  ['Presiden ketiga Republik Indonesia adalah…', 'B.J. Habibie', 'Abdurrahman Wahid', 'Megawati Soekarnoputri'],
+  ['Pencipta lagu Indonesia Raya adalah…', 'W.R. Supratman', 'Ismail Marzuki', 'C. Simanjuntak'],
+  ['Tokoh emansipasi wanita Indonesia adalah…', 'R.A. Kartini', 'Cut Nyak Dien', 'Dewi Sartika'],
+  ['Hari Pahlawan diperingati setiap tanggal…', '10 November', '17 Agustus', '2 Mei'],
+  ['Hari Pendidikan Nasional diperingati setiap tanggal…', '2 Mei', '21 April', '20 Mei'],
+  ['Ibu kota negara Malaysia adalah…', 'Kuala Lumpur', 'Bangkok', 'Manila'],
+  ['Planet terbesar di tata surya adalah…', 'Jupiter', 'Saturnus', 'Bumi'],
+  ['Lapisan atmosfer tempat terjadinya cuaca adalah…', 'Troposfer', 'Stratosfer', 'Mesosfer'],
+  ['Alat untuk mengukur suhu adalah…', 'Termometer', 'Barometer', 'Neraca'],
+  ['Hewan pemakan tumbuhan disebut…', 'Herbivora', 'Karnivora', 'Omnivora'],
+  ['Tari Kecak berasal dari daerah…', 'Bali', 'Jawa Barat', 'Sumatera Utara'],
+  ['Rumah adat Rumah Gadang berasal dari…', 'Sumatera Barat', 'Aceh', 'Papua'],
+  ['Senjata tradisional Rencong berasal dari…', 'Aceh', 'Jawa Barat', 'Bali'],
+  ['Satelit alami Bumi adalah…', 'Bulan', 'Mars', 'Fobos'],
+  ['Hasil dari 15 × 4 adalah…', '60', '45', '65']
+);
+
+/* Kuis Islami */
+const ISLAM = {
+  sd1: [
+    ['Kitab suci umat Islam adalah…', "Al-Qur'an", 'Injil', 'Taurat'],
+    ['Nabi terakhir adalah Nabi…', 'Muhammad SAW', 'Isa AS', 'Musa AS'],
+    ['Rukun Islam ada sebanyak…', '5', '3', '6'],
+    ['Rukun Iman ada sebanyak…', '6', '5', '4'],
+    ['Kota kelahiran Nabi Muhammad SAW adalah…', 'Mekah', 'Madinah', 'Kairo'],
+    ['Arah kiblat umat Islam saat salat adalah…', "Ka'bah", 'Masjid Nabawi', 'Bukit Safa'],
+    ['Salat wajib dilakukan sehari semalam sebanyak…', '5 kali', '3 kali', '7 kali'],
+    ['Bulan puasa bagi umat Islam adalah bulan…', 'Ramadan', 'Muharam', 'Rajab'],
+    ['Hari raya setelah bulan Ramadan adalah…', 'Idulfitri', 'Iduladha', 'Maulid Nabi'],
+    ['Jawaban salam "Assalamualaikum" adalah…', 'Waalaikumsalam', 'Alhamdulillah', 'Bismillah'],
+    ['Ucapan sebelum makan adalah…', 'Bismillah', 'Alhamdulillah', 'Astaghfirullah'],
+    ['Ucapan setelah selesai makan adalah…', 'Alhamdulillah', 'Bismillah', 'Subhanallah'],
+    ['Saat melihat ciptaan Allah yang indah, kita mengucap…', 'Subhanallah', 'Bismillah', 'Astaghfirullah'],
+    ['Saat bersin kita mengucap…', 'Alhamdulillah', 'Bismillah', 'Astaghfirullah'],
+    ['Tempat umat Islam salat berjamaah adalah…', 'Masjid', 'Pasar', 'Sekolah'],
+    ['Orang yang mengumandangkan azan disebut…', 'Muazin', 'Imam', 'Khatib'],
+    ['Salat Subuh dikerjakan sebanyak…', '2 rakaat', '3 rakaat', '4 rakaat'],
+    ['Salat Magrib dikerjakan sebanyak…', '3 rakaat', '2 rakaat', '4 rakaat'],
+    ['Salat Zuhur dikerjakan sebanyak…', '4 rakaat', '2 rakaat', '3 rakaat'],
+    ['Malaikat yang menyampaikan wahyu kepada para nabi adalah…', 'Jibril', 'Mikail', 'Israfil'],
+    ['Nabi yang membuat kapal besar adalah Nabi…', 'Nuh AS', 'Ibrahim AS', 'Sulaiman AS'],
+    ['Nabi yang ditelan ikan besar adalah Nabi…', 'Yunus AS', 'Nuh AS', 'Musa AS'],
+    ['Nabi yang dapat berbicara dengan hewan adalah Nabi…', 'Sulaiman AS', 'Yusuf AS', 'Ayub AS'],
+    ['Surah pertama dalam Al-Qur\'an adalah…', 'Al-Fatihah', 'Al-Ikhlas', 'An-Nas'],
+    ['Surah terakhir dalam Al-Qur\'an adalah…', 'An-Nas', 'Al-Falaq', 'Al-Baqarah'],
+    ['Bersuci dengan air sebelum salat disebut…', 'Wudu', 'Tidur', 'Makan'],
+    ['Pada Iduladha umat Islam menyembelih hewan…', 'Kurban', 'Buruan', 'Hias'],
+    ['Ibu kandung Nabi Muhammad SAW bernama…', 'Aminah', 'Khadijah', 'Aisyah'],
+    ['Khalifah pertama setelah Nabi Muhammad SAW adalah…', 'Abu Bakar', 'Umar', 'Ali'],
+    ['Saat mendengar kabar duka, kita mengucap…', "Innalillahi wa inna ilaihi raji'un", 'Subhanallah', 'Bismillah'],
+    ['Puasa Ramadan dilakukan dari…', 'Subuh sampai Magrib', 'Pagi sampai Siang', 'Magrib sampai Subuh'],
+    ['Sifat Rasul yang berarti jujur adalah…', 'Siddiq', 'Fathanah', 'Tabligh']
+  ],
+  sd2: [
+    ['Surah terpanjang dalam Al-Qur\'an adalah…', 'Al-Baqarah', 'Ali Imran', 'An-Nisa'],
+    ["Jumlah surah dalam Al-Qur'an adalah…", '114', '99', '30'],
+    ["Jumlah juz dalam Al-Qur'an adalah…", '30', '114', '60'],
+    ['Wahyu pertama diterima Nabi Muhammad SAW di…', 'Gua Hira', 'Gua Tsur', 'Masjidilharam'],
+    ['Wahyu pertama yang turun adalah awal surah…', 'Al-Alaq', 'Al-Fatihah', 'Al-Muddatsir'],
+    ['Perintah salat lima waktu diterima Nabi saat peristiwa…', 'Isra Mikraj', 'Hijrah', 'Fathu Makkah'],
+    ['Perang Badar terjadi pada bulan…', 'Ramadan', 'Muharam', 'Zulhijah'],
+    ['Kalender Hijriah dihitung sejak peristiwa…', 'Hijrah Nabi ke Madinah', 'Kelahiran Nabi', 'Turunnya wahyu pertama'],
+    ['Bulan pertama dalam kalender Hijriah adalah…', 'Muharam', 'Ramadan', 'Syawal'],
+    ['Hari Raya Iduladha jatuh pada tanggal…', '10 Zulhijah', '1 Syawal', '12 Rabiulawal'],
+    ['Hari Raya Idulfitri jatuh pada tanggal…', '1 Syawal', '10 Zulhijah', '1 Muharam'],
+    ['Rukun Islam yang ketiga adalah…', 'Zakat', 'Puasa', 'Haji'],
+    ['Rukun Iman yang kelima adalah iman kepada…', 'Hari akhir', 'Rasul', 'Kitab'],
+    ['Jumlah nabi dan rasul yang wajib diketahui adalah…', '25', '24', '99'],
+    ['Kitab Zabur diturunkan kepada Nabi…', 'Daud AS', 'Musa AS', 'Isa AS'],
+    ['Khulafaur Rasyidin yang keempat adalah…', 'Ali bin Abi Thalib', 'Utsman bin Affan', 'Umar bin Khattab'],
+    ['Sahabat Nabi yang dijuluki Al-Faruq adalah…', 'Umar bin Khattab', 'Abu Bakar', 'Ali bin Abi Thalib'],
+    ['Sahabat yang menjadi muazin pertama dalam Islam adalah…', 'Bilal bin Rabah', 'Abu Hurairah', 'Zaid bin Tsabit'],
+    ['Gerakan salat setelah rukuk adalah…', 'Iktidal', 'Sujud', 'Tasyahud'],
+    ['Hukum salat lima waktu adalah…', 'Fardu ain', 'Sunah', 'Mubah'],
+    ['Tempat berwukuf saat ibadah haji adalah…', 'Padang Arafah', 'Mina', 'Muzdalifah'],
+    ['Berlari kecil antara bukit Safa dan Marwah disebut…', 'Sai', 'Tawaf', 'Wukuf'],
+    ["Mengelilingi Ka'bah sebanyak tujuh kali disebut…", 'Tawaf', 'Sai', 'Tahalul'],
+    ['Nabi yang termasuk Ulul Azmi berjumlah…', '5', '3', '25'],
+    ['Surah Al-Ikhlas terdiri atas ayat sebanyak…', '4', '3', '5'],
+    ['Ayat Kursi terdapat dalam surah…', 'Al-Baqarah', 'Al-Fatihah', 'An-Nas'],
+    ['Malam Lailatulqadar terjadi pada bulan…', 'Ramadan', 'Syaban', 'Zulhijah'],
+    ['Bulan pelaksanaan ibadah haji adalah…', 'Zulhijah', 'Ramadan', 'Rajab'],
+    ['Surah yang wajib dibaca pada setiap rakaat salat adalah…', 'Al-Fatihah', 'Al-Ikhlas', 'Yasin'],
+    ['Tahun kelahiran Nabi Muhammad SAW dikenal dengan Tahun…', 'Gajah', 'Duka Cita', 'Hijrah'],
+    ['Kitab Taurat diturunkan kepada Nabi…', 'Musa AS', 'Daud AS', 'Isa AS'],
+    ['Malaikat yang bertugas membagi rezeki adalah…', 'Mikail', 'Jibril', 'Israfil'],
+    ['Malaikat yang bertugas meniup sangkakala adalah…', 'Israfil', 'Izrail', 'Rakib']
+  ]
+};
+/* Islam bergambar (usia 2–5) */
+const ISLAM_GAMBAR = [
+  { n: 'Masjid',        e: '🕌', t: 'Mana masjid, tempat kita salat?' },
+  { n: "Al-Qur'an",     e: '📖', t: "Mana Al-Qur'an, kitab suci kita?" },
+  { n: "Ka'bah",        e: '🕋', t: "Mana Ka'bah di Mekah?" },
+  { n: 'Bulan sabit',   e: '🌙', t: 'Mana bulan sabit penanda awal Ramadan?' },
+  { n: 'Tangan berdoa', e: '🤲', t: 'Mana tangan yang sedang berdoa?' },
+  { n: 'Unta',          e: '🐪', t: 'Mana unta, hewan padang pasir?' },
+  { n: 'Pohon kurma',   e: '🌴', t: 'Mana pohon kurma?' },
+  { n: 'Air wudu',      e: '💧', t: 'Mana air untuk berwudu?' }
+];
+
+/* Huruf hijaiyah: [huruf, nama, suku kata dasar] */
+const HIJ = [
+  ['ا','Alif','a'], ['ب','Ba','b'], ['ت','Ta','t'], ['ث','Tsa','ts'], ['ج','Jim','j'], ['ح','Ha','h'],
+  ['خ','Kha','kh'], ['د','Dal','d'], ['ذ','Dzal','dz'], ['ر','Ra','r'], ['ز','Zai','z'], ['س','Sin','s'],
+  ['ش','Syin','sy'], ['ص','Shad','sh'], ['ض','Dhad','dh'], ['ط','Tha','th'], ['ظ','Zha','zh'],
+  ['ع',"'Ain","'"], ['غ','Ghain','gh'], ['ف','Fa','f'], ['ق','Qaf','q'], ['ك','Kaf','k'],
+  ['ل','Lam','l'], ['م','Mim','m'], ['ن','Nun','n'], ['و','Waw','w'], ['ي','Ya','y']
+];
+const HARAKAT = { a: '\u064E', i: '\u0650', u: '\u064F' };
+
+/* Kelompok untuk "Mana yang berbeda?" */
+const KAT_EMO = {
+  Buah: ['🍎', '🍌', '🍊', '🍇', '🍓', '🍉', '🍍', '🥭'],
+  Hewan: ['🐱', '🐶', '🐮', '🐔', '🐘', '🐟', '🐰', '🐵'],
+  Kendaraan: ['🚗', '🚌', '🚲', '✈️', '🚢', '🚂', '🛵', '🚁'],
+  Makanan: ['🍕', '🍔', '🍩', '🍦', '🍰', '🍪', '🍙', '🍜']
+};
+const KATEGORI = [
+  { n: 'Buah', isi: ['Apel', 'Mangga', 'Jeruk', 'Pisang', 'Durian', 'Semangka'] },
+  { n: 'Hewan', isi: ['Kucing', 'Harimau', 'Kambing', 'Burung', 'Gajah', 'Katak'] },
+  { n: 'Kendaraan', isi: ['Mobil', 'Kereta', 'Pesawat', 'Kapal', 'Sepeda', 'Bus'] },
+  { n: 'Alat musik', isi: ['Angklung', 'Gamelan', 'Gitar', 'Piano', 'Kolintang', 'Seruling'] },
+  { n: 'Planet', isi: ['Merkurius', 'Venus', 'Bumi', 'Mars', 'Jupiter', 'Saturnus'] },
+  { n: 'Pakaian', isi: ['Baju', 'Celana', 'Sepatu', 'Topi', 'Jaket', 'Kaus kaki'] },
+  { n: 'Alat sekolah', isi: ['Buku', 'Pensil', 'Penggaris', 'Penghapus', 'Tas', 'Spidol'] },
+  { n: 'Pulau', isi: ['Jawa', 'Sumatra', 'Bali', 'Sulawesi', 'Kalimantan', 'Papua'] },
+  { n: 'Profesi', isi: ['Dokter', 'Guru', 'Petani', 'Polisi', 'Pilot', 'Koki'] },
+  { n: 'Sayuran', isi: ['Bayam', 'Wortel', 'Kangkung', 'Sawi', 'Brokoli', 'Buncis'] },
+  { n: 'Nabi', isi: ['Nuh', 'Ibrahim', 'Musa', 'Isa', 'Yusuf', 'Daud'] },
+  { n: 'Sahabat Nabi', isi: ['Abu Bakar', 'Umar', 'Utsman', 'Ali', 'Bilal', 'Khalid'] },
+  { n: 'Rukun Islam', isi: ['Syahadat', 'Salat', 'Zakat', 'Puasa', 'Haji'] },
+  { n: 'Bilangan genap', khusus: true, isi: ['2', '4', '6', '8', '10', '12', '14'], lain: ['3', '5', '7', '9', '11', '13', '15'] },
+  { n: 'Bilangan prima', khusus: true, isi: ['2', '3', '5', '7', '11', '13', '17'], lain: ['4', '6', '8', '9', '10', '12', '15'] },
+  { n: 'Kelipatan 3', khusus: true, isi: ['3', '6', '9', '12', '15', '18', '21'], lain: ['4', '5', '7', '10', '11', '13', '16'] }
+];
+
+/* Tema memori */
+const TEMA_MEM = [
+  EMO_MEM,
+  ['🕌', '📖', '🕋', '🌙', '🤲', '🐪', '🌴', '⭐'],
+  ['🚗', '🚌', '🚲', '✈️', '🚢', '🚂', '🚁', '🛵', '🚒', '🚜'],
+  ['🍕', '🍔', '🍟', '🍩', '🍦', '🍰', '🍪', '🍙', '🍜', '🍢']
+];
+
+/* Tambahan konten lain */
+HURUF_KATA.push(['Semangka', '🍉'], ['Payung', '☂️'], ['Kapal', '🚢'], ['Tomat', '🍅'], ['Bunga', '🌸'], ['Jam', '⏰'],
+  ['Roti', '🍞'], ['Daun', '🍃'], ['Es krim', '🍦'], ['Gitar', '🎸'], ['Harimau', '🐯'], ['Unta', '🐪']);
+KATA_SD1.push(['SEMANGKA', '🍉'], ['KELAPA', '🥥'], ['TOMAT', '🍅'], ['GITAR', '🎸'], ['KUDA', '🐴'], ['BEBEK', '🦆'],
+  ['LAMPU', '💡'], ['JAGUNG', '🌽'], ['KERETA', '🚂'], ['TELUR', '🥚'], ['BINTANG', '⭐'], ['UNTA', '🐪'], ['MASJID', '🕌']);
+ANAGRAM.push('SEKOLAH', 'MATEMATIKA', 'TELESKOP', 'JAKARTA', 'SURABAYA', 'BANDUNG', 'PEGUNUNGAN', 'RAMADAN', 'HIJRAH',
+  'SAJADAH', 'MUHARAM', 'KURBAN', 'MASJID', 'PELAUT', 'PETANI');
+BAKU.push(['aktivitas', 'aktifitas'], ['hakikat', 'hakekat'], ['november', 'nopember'], ['februari', 'pebruari'],
+  ['sekadar', 'sekedar'], ['asas', 'azas'], ['andal', 'handal'], ['azan', 'adzan'], ['salat', 'shalat'],
+  ['zikir', 'dzikir'], ['Ramadan', 'Ramadhan'], ['ilmuwan', 'ilmuan']);
+HEWAN.push({ n: 'Buaya', e: '🐊', s: null, m: 'Ikan' }, { n: 'Burung hantu', e: '🦉', s: 'Hu hu', m: 'Tikus' },
+  { n: 'Paus', e: '🐳', s: null, m: 'Plankton' }, { n: 'Semut', e: '🐜', s: null, m: 'Gula' },
+  { n: 'Siput', e: '🐌', s: null, m: 'Daun' });
+KARTU.push({ nama: 'Kartu Masjid', emoji: '🕌' }, { nama: "Kartu Al-Qur'an", emoji: '📖' }, { nama: "Kartu Ka'bah", emoji: '🕋' },
+  { nama: 'Kartu Bulan Sabit', emoji: '🌙' }, { nama: 'Kartu Unta', emoji: '🐪' }, { nama: 'Kartu Kurma', emoji: '🌴' },
+  { nama: 'Kartu Doa', emoji: '🤲' }, { nama: 'Kartu Jam Pintar', emoji: '⏰' }, { nama: 'Kartu Pelangi', emoji: '🌈' },
+  { nama: 'Kartu Roket', emoji: '🚀' });
+LENCANA.push(
+  { k: 'islam',    e: '🌙', n: 'Cahaya Ilmu',      d: 'Kuis Islami dengan nilai sempurna' },
+  { k: 'hijaiyah', e: '🕌', n: 'Pandai Hijaiyah',  d: 'Hijaiyah dengan nilai sempurna' },
+  { k: 'jam',      e: '⏰', n: 'Ahli Jam',         d: 'Baca Jam dengan nilai sempurna' },
+  { k: 'campur',   e: '🎲', n: 'Petualang Soal',   d: 'Tantangan Campur dengan 80% benar' }
+);
+Object.assign(LABEL_AREA, {
+  islam: 'Pengetahuan Islami', hijaiyah: 'Huruf hijaiyah', logika: 'Logika & pengamatan', jam: 'Membaca jam'
+});
